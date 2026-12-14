@@ -7,7 +7,7 @@ description: Sổ tay xây dựng website fullstack JavaScript/TypeScript theo �
 
 > File này mô tả **cách người dùng xây web**. Khi đọc file này, hãy build theo đúng hướng dưới đây: dùng stack và quy ước họ đã quen, đồng thời áp dụng các **nâng cấp chuyên nghiệp** ở mục 8 (đừng sao chép lại các lỗi của code mẫu khi dạy học).
 >
-> Cập nhật lần cuối: 2026-12-14 · Phiên bản 2
+> Cập nhật lần cuối: 2026-12-14 · Phiên bản 3
 >
 > Bản gốc: repo GitHub `minhngoc06022017/FanchantBTS`, đường dẫn `.claude/skills/fullstack-web-playbook/SKILL.md`.
 
@@ -220,7 +220,7 @@ Node 22, npm, nodemon (Express), Nest CLI, Prisma CLI, Postman (script `pm.globa
 | node_52 ExpressJS | Mạng xã hội mini: bài viết, auth, Google login, RBAC, chat Socket.IO, GraphQL, upload | Đã học xong (code mẫu của lớp) |
 | node_52 NestJS | Port phần auth + article sang Nest với guard/strategy | Đã học xong |
 | node_fe_nextjs | FE cho mạng xã hội: admin role/permission, chat, 2FA, i18n, Docker CI/CD | Code mẫu tham khảo |
-| Loldle (vanilla JS), thư mục `loldle/` trong repo FanchantBTS | Game đoán hằng ngày, i18n, gọi API ngoài | Dở dang. Đây là bản sao game có sẵn, nếu phát triển tiếp thì chuyển thành game nguyên bản (giữ cơ chế đoán hằng ngày) |
+| Loldle (vanilla JS), repo FanchantBTS: FE ở `fe/`, BE (sắp làm) ở `be/` | Game đoán hằng ngày, i18n, gọi API ngoài | Dở dang. Đây là bản sao game có sẵn, nếu phát triển tiếp thì chuyển thành game nguyên bản (giữ cơ chế đoán hằng ngày) |
 
 ## 11. Nhật ký kiến thức mới
 
@@ -228,6 +228,7 @@ Node 22, npm, nodemon (Express), Nest CLI, Prisma CLI, Postman (script `pm.globa
 
 | Ngày | Kiến thức | Áp dụng thế nào |
 |---|---|---|
+| 2026-12-14 | Chia repo FanchantBTS thành monorepo `fe/` + `be/` | Phiên bản 3: một repo cho mỗi sản phẩm, FE và BE chung repo |
 | 2026-12-14 | Đưa sổ tay và Loldle lên repo FanchantBTS | Phiên bản 2: bản trong repo là bản gốc |
 | 2026-12-14 | Tạo sổ tay từ tài liệu khóa CyberSoft (BE node_52 + FE) | Phiên bản 1 |
 
