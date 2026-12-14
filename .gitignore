@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Biến môi trường và secret: không bao giờ commit
+.env
+.env.*
+!.env.example
+client_secret*.json
+
+# Build
+.next/
+dist/
+build/
+
+# Prisma client sinh tự động
+**/generated/prisma/
+
+# Hệ điều hành / editor
+.DS_Store
+__MACOSX/
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+
+# Cài đặt cá nhân của Claude Code (skill thì vẫn commit)
+.claude/settings.local.json

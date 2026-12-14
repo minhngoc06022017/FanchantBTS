@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoLdle Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="title-row">
+            <h1>LoL<span>dle</span></h1>
+            <!-- Nút đổi ngôn ngữ -->
+            <div class="lang">
+                <button id="btnLang" class="btn-lang" type="button">🌐 <span id="langName">English</span> ▾</button>
+                <ul id="langMenu" class="lang-menu hidden">
+                    <li data-lang="en">English</li>
+                    <li data-lang="vi">Tiếng Việt</li>
+                    <li data-lang="ko">한국어</li>
+                </ul>
+            </div>
+        </div>
+        <p data-i18n="subtitle"></p>
+        <nav>
+            <button class="tab active" data-mode="classic" data-i18n="tabClassic"></button>
+            <button class="tab" data-mode="quote" data-i18n="tabQuote"></button>
+            <button class="tab" data-mode="ability" data-i18n="tabAbility"></button>
+            <button class="tab" data-mode="splash" data-i18n="tabSplash"></button>
+        </nav>
+    </header>
+
+    <main>
+        <p id="hint" class="hint"></p>
+
+        <!-- Khu vực ảnh cho chế độ Splash -->
+        <div id="splashBox" class="splash hidden"></div>
+
+        <!-- Khu vực cho chế độ Quote -->
+        <blockquote id="quoteBox" class="quote hidden"></blockquote>
+
+        <!-- Khu vực cho chế độ Ability -->
+        <div id="abilityBox" class="ability hidden"><img id="abilityImg" alt="skill"></div>
+        <p id="abilityLabel" class="hint hidden"></p>
+
+        <!-- Ô nhập + gợi ý -->
+        <div class="search">
+            <input id="inputChamp" type="text" data-i18n-placeholder="placeholder" autocomplete="off">
+            <ul id="suggest" class="suggest hidden"></ul>
+        </div>
+
+        <div id="result" class="result hidden"></div>
+
+        <!-- Bảng kết quả Classic -->
+        <div id="classicBox" class="table-wrap">
+            <div class="row head">
+                <div data-i18n="colChamp"></div><div data-i18n="colGender"></div><div data-i18n="colPos"></div><div data-i18n="colSpecies"></div>
+                <div data-i18n="colResource"></div><div data-i18n="colRange"></div><div data-i18n="colRegion"></div><div data-i18n="colYear"></div>
+            </div>
+            <div id="rows"></div>
+        </div>
+
+        <!-- Danh sách đoán sai cho chế độ Splash -->
+        <div id="splashGuesses" class="splash-guesses hidden"></div>
+
+        <button id="btnNew" class="btn-new" data-i18n="newGame"></button>
+    </main>
+
+    <!-- Banner quảng cáo ở cuối trang -->
+    <footer class="ad-footer">
+        <div id="adSlot" class="ad-slot"></div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.6.8/axios.min.js"></script>
+    <script src="data.js"></script>
+    <script src="quotes.js"></script>
+    <script src="i18n.js"></script>
+    <script src="app.js"></script>
+    <script src="ads.js"></script>
+</body>
+</html>
